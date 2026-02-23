@@ -14,7 +14,7 @@ const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, tra
 const stagger = { visible: { transition: { staggerChildren: 0.1 } } };
 
 const contactInfo = [
-  { icon: Phone, label: "Phone", value: "+91 98765 43210" },
+  { icon: Phone, label: "Phone", value: "+91 9845203882" },
   { icon: Mail, label: "Email", value: "freezecontrol123@gmail.com" },
   { icon: Mail, label: "Email", value: "freezecontrol1234@gmail.com" },
   { icon: MapPin, label: "Address", value: "123 Industrial Area, Your City" },
